@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Final</title>
+        <link rel="icon" type="image/png" href="assets/a-favicon.png">
+        <link rel="stylesheet" href="style.css">
+        <script defer src="menu.js"></script>
+    </head>
+
+    <body>
+        <main>
+            <h1 aria-label="Adrian Castillo">
+                <!-- MP4 file of the Animation of my logo -->
+                <video src="assets/adrian.mp4" muted loop playsinline preload="auto" aria-hidden="true"></video>
+                <!-- Vector lettering -->
+                <svg viewBox="0 0 468 124" aria-hidden="true">
+                    <defs>
+                        <path id="a" fill-rule="evenodd" d="M69 45C57 31 31 44 19 65S8 113 29 111Q41 112 52 100C56 119 90 112 99 85Q100 76 93 80Q78 96 79 77Q80 68 91 40H71ZM57 53C67 56 49 88 40 87C30 86 45 51 57 53Z"/>
+                        <g id="script" stroke-linejoin="round">
+                            <use href="#a"/>
+                            <use href="#a" x="79"/>
+                            <path d="M143 49L158 13H179Q149 95 164 86Q172 83 188 46Q174 37 183 20L206 24Q192 40 222 40Q246 38 236 64Q224 94 241 85L249 76L253 89Q244 111 219 111Q196 112 207 84L217 53L203 52Q176 117 145 111Q123 109 143 49Z"/>
+                            <circle cx="276" cy="24" r="11.5"/>
+                            <path d="M261 40H283Q257 103 282 81L290 73L293 87Q278 115 253 110Q225 107 261 40Z"/>
+                            <use href="#a" x="270"/>
+                            <path d="M357 87L380 40H402L395 56Q414 34 435 42Q450 46 436 79Q433 94 447 80Q463 78 446 99Q431 116 413 109Q401 104 417 63Q429 27 381 111Q351 111 357 87Z"/>
+                        </g>
+                    </defs>
+                    <use href="#script" stroke="var(--edge)" fill="var(--edge)" stroke-width="23"/>
+                    <use href="#script" stroke="var(--paper)" fill="var(--paper)" stroke-width="12"/>
+                    <use href="#script" fill="var(--ink)"/>
+                </svg>
+            </h1>
+        </main>
+
+        <button id="toggle" aria-expanded="false" aria-controls="portfolio" aria-label="Portfolio menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="portfolio" aria-label="Portfolio" inert>
+            <div class="links">
+                <h2>PROJECTS</h2>
+                <!-- Project URLs -->
+                <div class="projects">
+                    <a href="https://carloscleaningservices.com/">01 Carlos Cleaning Service</a>
+                    <a href="https://bean-5ic.pages.dev/">02 Bean</a>
+                    <a href="#wordpress">03 WORDPRESS</a>
+                </div>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+
+        <!-- Local previews for links that don't yet have a destination. -->
+        <dialog aria-labelledby="title">
+            <button aria-label="Back to projects">← Back</button>
+            <h2 id="title"></h2>
+            <p></p>
+        </dialog>
+    </body>
+</html>

@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #000000;
+    font-family: Menlo, "DejaVu Sans Mono", Consolas, monospace;
+}
+
+/* About page layout */
+
+main {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 8vh 6.5vw 20vh;
+    display: grid;
+    align-items: center;
+}
+
+/* Introduction typography */
+
+h1 {
+    margin: 0;
+    max-width: 21.5ch;
+    font-size: clamp(2rem, 6.65vw, 8rem);
+    font-weight: 700;
+    line-height: 1.32;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 9vw;
+    }
+}
